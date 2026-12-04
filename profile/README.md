@@ -1,53 +1,59 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/archsys-solvers/.github/main/assets/logo.svg?v=2" width="195" height="195" alt="ArchSys Solvers Logo" />
+<img src="https://raw.githubusercontent.com/archsys-solvers/.github/main/assets/logo.svg?v=2" width="180" height="180" alt="ArchSys Solvers" />
 
 # ArchSys Solvers
 
-**Computer Architecture Systems & High-Performance Scientific Computing**
+**Computer Architecture Systems &amp; High-Performance Scientific Computing**
 
-[![Languages](https://img.shields.io/badge/Languages-C%20%7C%20C%2B%2B%20%7C%20Assembly%20%7C%20Python-00599C?logo=c%2B%2B&logoColor=white)](https://en.cppreference.com/)
-[![HPC](https://img.shields.io/badge/Field-High--Performance%20Computing-orange)](#)
-[![Architectures](https://img.shields.io/badge/Architectures-x86--64%20%7C%20ARM64%20%7C%20RISC--V-0969da)](#)
-[![Vectorization](https://img.shields.io/badge/SIMD-AVX--512%20%7C%20AVX2%20%7C%20NEON%20%7C%20RVV-7a3e9d)](#)
+[![Live Dashboard](https://img.shields.io/badge/Dashboard-archsys--solvers.github.io-2055c5?logo=github&logoColor=white)](https://archsys-solvers.github.io/)
+[![Solver Docs](https://img.shields.io/badge/Docs-data--oriented--solver-1f7a5c?logo=readthedocs&logoColor=white)](https://archsys-solvers.github.io/data-oriented-solver/)
+[![Languages](https://img.shields.io/badge/Languages-C%20%7C%20C%2B%2B%20%7C%20SystemVerilog%20%7C%20Assembly%20%7C%20Python-00599C?logo=c%2B%2B&logoColor=white)](https://github.com/archsys-solvers)
+[![Architectures](https://img.shields.io/badge/ISAs-x86--64%20%7C%20ARM64%20%7C%20RISC--V-0969da)](https://github.com/archsys-solvers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](https://opensource.org/licenses/MIT)
 
 <p align="center">
-  <em>Engineering zero-overhead scientific solvers and computational systems designed from the silicon memory hierarchy up.</em>
+  <em>Scientific solvers, custom RISC-V hardware extensions, and performance analysis tools built around the memory hierarchy.</em>
 </p>
 
 </div>
 
 ---
 
+### Live activity dashboard
+
+Track public engineering work across all repositories at **[archsys-solvers.github.io](https://archsys-solvers.github.io/)**:
+
+* **Commit scatter &amp; contribution telemetry:** Interactive commit activity plotted by date and UTC hour (`7 days`, `30 days`, `12 weeks`, `All time`), paired with daily and weekly contribution timelines (`30D`, `60D`, `90D`, `6M`, `1Y`).
+* **Repository &amp; language breakdown:** Live codebase distribution across Assembly, SystemVerilog, C++, Python, TypeScript, Tcl, and C, alongside CI status and per-repository commit volume.
+* **Searchable timeline &amp; people directory:** Filterable log of commits, pull requests, merges, and issues, plus active contributors and organization members.
+
+---
+
 ### About ArchSys Solvers
 
-**ArchSys Solvers** is an open research and engineering initiative dedicated to bridging the divide between algorithmic computational mathematics and modern computer architecture. 
-
-As microprocessors encounter the physical constraints of the **Memory Wall** and power scaling, computational performance is increasingly governed by memory layout, cache residency, and register vectorization rather than raw clock frequency. We investigate, build, and publish high-performance computational kernels, scientific solvers, and systems software engineered to extract peak efficiency from modern CPU and heterogeneous architectures.
+**ArchSys Solvers** is an open engineering and research group focused on numerical software and hardware-conscious systems. Modern solver speed is usually bottlenecked by memory traffic, cache misses, and instruction throughput rather than raw clock rate. Our projects study and build practical code for CPU cache layouts, SIMD vectorization, custom RISC-V instructions, and cross-architecture benchmarking.
 
 ---
 
-### Core Research & Systems Domains
+### Technical focus areas
 
-#### 1. Computer Architecture & Cache Memory Systems
-* **Data-Oriented Design (DOD):** Transforming traditional object-oriented layouts (Array-of-Structures, AoS) into cache-optimal Structure-of-Arrays (SoA) and tiled Array-of-Structures-of-Arrays (AoSoA) memory patterns.
-* **Cache Hierarchy Optimization:** Maximizing L1D spatial locality, minimizing private L2 miss penalties, and mitigating shared Last-Level Cache (LLC) contention.
-* **Hardware Performance Telemetry:** In-depth microarchitectural profiling using hardware performance counters (PMU) to measure Instructions Per Cycle (IPC), cache miss ratios, and memory bus saturation.
+#### 1. Computer architecture &amp; memory systems
+* Comparing Array-of-Structures (AoS), Structure-of-Arrays (SoA), and tiled AoSoA layouts under L1D, L2, and shared L3 cache pressure.
+* Designing and verifying custom instruction extensions in SystemVerilog RTL for open RISC-V cores, from simulation through FPGA synthesis.
+* Measuring hardware performance counters (IPC, cache miss rates, memory bandwidth) across Linux and macOS targets.
 
-#### 2. Modern Systems C++ & Metaprogramming
-* **Zero-Cost Abstractions:** Utilizing C++17, C++20, and C++23 template metaprogramming, concepts, and compile-time evaluation to provide expressive mathematical APIs with zero runtime overhead.
-* **Expression Templates & Embedded DSLs:** Eliminating intermediate vector allocations by fusing arithmetic expressions into single-pass hardware loops directly inside vector registers.
-* **Hardware-Conscious Memory Management:** Cache-line aligned dynamic allocators, huge pages support, and NUMA-aware allocation strategies.
+#### 2. Systems C++ &amp; numerical kernels
+* C++17/20 template metaprogramming and expression templates that fuse vector operations into single-pass register loops without temporary heap allocations.
+* Cache-line aligned allocators and multi-threaded execution for stencil and iterative linear solver workloads.
+* Portable SIMD backends targeting x86-64 (AVX-512, AVX2), ARM64 (NEON), and RISC-V.
 
-#### 3. High-Performance Computing (HPC) & Solvers
-* **Scientific Simulation Kernels:** Iterative linear system solvers, sparse/dense matrix operators, stencil computations, and numerical differential equation discretizations.
-* **Cross-ISA Hardware Vectorization:** Portable SIMD acceleration targeting 512-bit ZMM (x86 AVX-512), 256-bit YMM (AVX2), 128-bit (ARM NEON), and RISC-V Vector (RVV) extensions.
-* **Parallel Execution Models:** Scalable multi-core parallelism using thread pools, lock-free work-stealing schedulers, and NUMA-domain thread affinity.
+#### 3. Performance portability &amp; reproducibility
+* Automated CPU/GPU performance portability scoring, MPI strong/weak scaling diagnostics, and SHA-256 provenance checks on benchmark outputs.
 
 ---
 
-### Empirical Performance Highlights
+### Benchmark overview
 
 <div align="center">
   <a href="https://archsys-solvers.github.io/data-oriented-solver/">
@@ -57,31 +63,30 @@ As microprocessors encounter the physical constraints of the **Memory Wall** and
 
 ---
 
-### Architecture Landscape & Hardware Validation
+### Hardware targets
 
-All computational kernels and solver implementations are empirically benchmarked across diverse hardware platforms:
-
-| Architecture | Microarchitecture / Platform | Vector Engine | Key Characteristics |
+| Architecture | Platform | Vector / Compute Unit | Notes |
 | :--- | :--- | :--- | :--- |
-| **x86-64** | Intel Xeon / Core i9 (Cascade Lake) | 512-bit AVX-512 F/CD/BW/DQ/VL | Wide vector registers, high memory bandwidth, 19.25 MB L3 |
-| **x86-64** | AMD Ryzen / EPYC (Zen) | 256-bit AVX2 + FMA3 | High core density, modular chiplet architecture |
-| **Server ARM64** | Ampere Altra (Neoverse-N1) | Dual 128-bit NEON | Sustained 3.0 GHz server cores, 1 MB private L2 per core |
-| **Client ARM64** | Apple Silicon M-series | 128-bit NEON / AMX | High-bandwidth unified memory architecture |
-| **RISC-V** | RV64GCV Implementations | RISC-V Vector Extension (RVV) | Open-standard vector processing and research emulation |
+| **x86-64** | Intel Xeon / Core (Cascade Lake) | 512-bit AVX-512 | Wide ZMM vector registers, 19.25 MB L3 cache |
+| **x86-64** | AMD Ryzen / EPYC (Zen) | 256-bit AVX2 + FMA3 | Chiplet cache hierarchy, high core count |
+| **ARM64 Server** | Ampere Altra (Neoverse-N1) | Dual 128-bit NEON | 3.0 GHz server cores, 1 MB private L2 per core |
+| **ARM64 Client** | Apple Silicon M-series | 128-bit NEON | Unified high-bandwidth memory |
+| **RISC-V** | OpenHW CVE2 (RV32) &amp; RV64GCV | Custom ISA RTL &amp; RVV | Verilator simulation and FPGA synthesis |
 
 ---
 
-### Repositories & Initiatives
+### Public repositories
 
-* [**data-oriented-solver**](https://github.com/archsys-solvers/data-oriented-solver): High-performance C++17 scientific computing engine evaluating Data-Oriented Design (AoS vs. SoA vs. AoSoA), CPU cache efficiency, AVX-512 / NEON vectorization, and expression template loop fusion.
-  * [Interactive Documentation & Benchmarks](https://archsys-solvers.github.io/data-oriented-solver/)
-* **Hardware Probing & Telemetry:** Native C++ microarchitectural probe libraries extracting CPU topology, cache line sizes, and vector execution capabilities across Linux, macOS, and BSD systems.
-* **Future Computational Solvers:** Generalizing data-oriented stencil frameworks and high-order iterative solvers for scientific computing.
+* **[cve2-custom-isa-extension](https://github.com/archsys-solvers/cve2-custom-isa-extension):** Custom integer square-root (`isqrt`) instruction extension for the OpenHW CVE2 32-bit RISC-V core, with SystemVerilog RTL, simulation testbenches, and FPGA synthesis flows.
+* **[data-oriented-solver](https://github.com/archsys-solvers/data-oriented-solver):** C++17 scientific computing framework comparing AoS, SoA, and AoSoA memory layouts, AVX-512 / NEON vectorization, and expression-template loop fusion ([documentation](https://archsys-solvers.github.io/data-oriented-solver/)).
+* **[cpu-gpu-portability-analyzer](https://github.com/archsys-solvers/cpu-gpu-portability-analyzer):** Python CLI and Jupyter toolkit for CPU/GPU performance portability metrics, SHA-256 benchmark provenance auditing, and MPI scaling analysis.
+* **[archsys-solvers.github.io](https://github.com/archsys-solvers/archsys-solvers.github.io):** Source for the public organization activity dashboard and live GitHub telemetry portal ([live site](https://archsys-solvers.github.io/)).
+* **[Frac2L](https://github.com/archsys-solvers/Frac2L):** Interactive complex-plane fractal explorer written in C with MiniLibX.
 
 ---
 
 <div align="center">
-  <sub>Founded & Maintained by <a href="https://github.com/ahmedez-zouine">Ahmed EZ-ZOUINE</a></sub>
+  <sub>Founded &amp; maintained by <a href="https://github.com/ahmedez-zouine">Ahmed EZ-ZOUINE</a> · <a href="https://archsys-solvers.github.io/">archsys-solvers.github.io</a></sub>
   <br>
-  <sub>Academic & Scientific Inquiries: <code>ahmed.ezzouine@um5r.ac.ma</code></sub>
+  <sub>Contact &amp; collaboration inquiries: <code>ahmed.ezzouine@um5r.ac.ma</code></sub>
 </div>
