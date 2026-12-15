@@ -6,11 +6,17 @@
 
 Open-source work on computer architecture, fast C++ solvers, and GPU cluster systems.
 
-[![Dashboard](https://img.shields.io/badge/Dashboard-archsys--solvers.github.io-2055c5?logo=github&logoColor=white)](https://archsys-solvers.github.io/)
-[![GPU Cluster Lab](https://img.shields.io/badge/Docs-GPU%20Cluster%20Lab-0284c7?logo=readthedocs&logoColor=white)](https://archsys-solvers.github.io/gpu-cluster-lab/)
-[![Solver Docs](https://img.shields.io/badge/Docs-Data--Oriented%20Solver-1f7a5c?logo=readthedocs&logoColor=white)](https://archsys-solvers.github.io/data-oriented-solver/)
-[![CVE2 Docs](https://img.shields.io/badge/Docs-CVE2%20ISQRT-234c62?logo=readthedocs&logoColor=white)](https://archsys-solvers.github.io/cve2-custom-isa-extension/)
-[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/ahmed.ezzouine)
+[![Dashboard](https://img.shields.io/badge/Dashboard-archsys--solvers.github.io-2055c5?style=flat-square&logo=github&logoColor=white)](https://archsys-solvers.github.io/)
+[![GPU Cluster Lab](https://img.shields.io/badge/Docs-GPU%20Cluster%20Lab-0284c7?style=flat-square&logo=readthedocs&logoColor=white)](https://archsys-solvers.github.io/gpu-cluster-lab/)
+[![Solver Docs](https://img.shields.io/badge/Docs-Data--Oriented%20Solver-0f766e?style=flat-square&logo=readthedocs&logoColor=white)](https://archsys-solvers.github.io/data-oriented-solver/)
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/ahmed.ezzouine)
+
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://github.com/archsys-solvers)
+[![C](https://img.shields.io/badge/C-283593?style=flat-square&logo=c&logoColor=white)](https://github.com/archsys-solvers)
+[![Assembly](https://img.shields.io/badge/Assembly-475569?style=flat-square)](https://github.com/archsys-solvers)
+[![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1e3a5f?style=flat-square)](https://github.com/archsys-solvers)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/archsys-solvers)
+[![ISAs](https://img.shields.io/badge/ISAs-x86--64%20%7C%20ARM64%20%7C%20RISC--V-0f172a?style=flat-square)](https://github.com/archsys-solvers)
 
 <br />
 
@@ -69,7 +75,7 @@ You can browse live commits by UTC hour, daily and weekly activity timelines (`3
 ---
 
 <div align="center">
-  <sub>Maintained by <a href="https://github.com/ahmedez-zouine">Ahmed EZ-ZOUINE</a> · <a href="https://archsys-solvers.github.io/">archsys-solvers.github.io</a> · <a href="https://buymeacoffee.com/ahmed.ezzouine">Support on Buy Me a Coffee</a></sub>
+  <sub>Maintained by <a href="https://github.com/ahmedez-zouine">Ahmed EZ-ZOUINE</a></sub>
   <br />
   <sub>Contact: <code>ahmed.ezzouine@um5r.ac.ma</code></sub>
 </div>
