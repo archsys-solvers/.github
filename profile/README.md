@@ -4,25 +4,25 @@
 
 # ArchSys Solvers
 
-Open-source work on computer architecture, fast C++ solvers, and GPU cluster systems.
+<p>Open-source work on computer architecture, fast C++ solvers, and GPU cluster systems.</p>
 
-[![Dashboard](https://img.shields.io/badge/Dashboard-archsys--solvers.github.io-2055c5?style=flat-square&logo=github&logoColor=white)](https://archsys-solvers.github.io/)
-[![GPU Cluster Lab](https://img.shields.io/badge/Docs-GPU%20Cluster%20Lab-0284c7?style=flat-square&logo=readthedocs&logoColor=white)](https://archsys-solvers.github.io/gpu-cluster-lab/)
-[![Solver Docs](https://img.shields.io/badge/Docs-Data--Oriented%20Solver-0f766e?style=flat-square&logo=readthedocs&logoColor=white)](https://archsys-solvers.github.io/data-oriented-solver/)
-[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/ahmed.ezzouine)
+<p>
+  <a href="https://archsys-solvers.github.io/"><img src="https://img.shields.io/badge/Dashboard-archsys--solvers.github.io-2055c5?style=flat-square&logo=github&logoColor=white" alt="Dashboard" /></a>
+  <a href="https://archsys-solvers.github.io/gpu-cluster-lab/"><img src="https://img.shields.io/badge/Docs-GPU%20Cluster%20Lab-0284c7?style=flat-square&logo=readthedocs&logoColor=white" alt="GPU Cluster Lab" /></a>
+  <a href="https://archsys-solvers.github.io/data-oriented-solver/"><img src="https://img.shields.io/badge/Docs-Data--Oriented%20Solver-0f766e?style=flat-square&logo=readthedocs&logoColor=white" alt="Solver Docs" /></a>
+  <a href="https://buymeacoffee.com/ahmed.ezzouine"><img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000" alt="Sponsor" /></a>
+</p>
 
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://github.com/archsys-solvers)
-[![C](https://img.shields.io/badge/C-283593?style=flat-square&logo=c&logoColor=white)](https://github.com/archsys-solvers)
-[![Assembly](https://img.shields.io/badge/Assembly-475569?style=flat-square)](https://github.com/archsys-solvers)
-[![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1e3a5f?style=flat-square)](https://github.com/archsys-solvers)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/archsys-solvers)
-[![ISAs](https://img.shields.io/badge/ISAs-x86--64%20%7C%20ARM64%20%7C%20RISC--V-0f172a?style=flat-square)](https://github.com/archsys-solvers)
+<p>
+  <a href="https://github.com/archsys-solvers"><img src="https://img.shields.io/badge/Languages-C%2B%2B%20%7C%20C%20%7C%20Assembly%20%7C%20SystemVerilog%20%7C%20Python-1e3a5f?style=flat-square&logo=cplusplus&logoColor=white" alt="Languages" /></a>
+  <a href="https://github.com/archsys-solvers"><img src="https://img.shields.io/badge/ISAs-x86--64%20%7C%20ARM64%20%7C%20RISC--V-0f172a?style=flat-square" alt="ISAs" /></a>
+</p>
 
-<br />
-
-<a href="https://archsys-solvers.github.io/gpu-cluster-lab/">
-  <img src="https://raw.githubusercontent.com/archsys-solvers/.github/main/assets/cluster-room.png" width="680" alt="Isometric view of the bare-metal GPU cluster racks, switch, admin cart, and researcher workstation" />
-</a>
+<p>
+  <a href="https://archsys-solvers.github.io/gpu-cluster-lab/">
+    <img src="https://raw.githubusercontent.com/archsys-solvers/.github/main/assets/cluster-room.png" width="660" alt="Isometric view of the bare-metal GPU cluster racks, switch, admin cart, and researcher workstation" />
+  </a>
+</p>
 
 <sub>Bare-metal GPU cluster lab, custom RISC-V hardware, and cache-aware C++ solvers.</sub>
 
