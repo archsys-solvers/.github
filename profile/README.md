@@ -72,6 +72,15 @@ You can browse live commits by UTC hour, daily and weekly activity timelines (`3
 | ARM64 Client | Apple Silicon M-series | 128-bit NEON | Unified high-bandwidth memory |
 | RISC-V | OpenHW CVE2 (RV32) &amp; RV64GCV | Custom ISA RTL &amp; RVV | Verilator simulation and Artix-7 FPGA synthesis |
 
+## Support &amp; Sponsors
+
+All labs, benchmarks, RTL designs, and documentation here are open-source and free to use. Sponsorships help cover hardware test time, FPGA/RISC-V dev boards, and bare-metal cluster experiments.
+
+<p>
+  <a href="https://buymeacoffee.com/ahmed.ezzouine"><img src="https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=000000" alt="Support on Buy Me a Coffee" /></a>
+  <a href="mailto:ahmed.ezzouine@um5r.ac.ma?subject=Sponsoring%20archsys-solvers"><img src="https://img.shields.io/badge/Inquire-Hardware%20%26%20Research%20Sponsorship-2055c5?style=flat-square&logo=maildotru&logoColor=white" alt="Hardware and Research Sponsorship" /></a>
+</p>
+
 ---
 
 <div align="center">
